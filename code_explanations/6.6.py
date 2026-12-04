@@ -7,10 +7,9 @@ favorite_languages = {
 
 friends = ["sarah", "jon"]
 
-for name in favorite_languages:
-    print(name.title())
 for name in friends:
-    if name in friends:
+    print(name.title())
+    if name in favorite_languages:
         print(f"cяб паря что прошел ")
     else:
         print("ну ты и пидор")
