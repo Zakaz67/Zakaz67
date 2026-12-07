@@ -1,14 +1,25 @@
-aliens = []
-# Создание 30 зеленых пришельцев.
-for alien_number in range (0,30):
-    new_alien = {'color': 'green', 'points': 5, 'speed': 'slow'}
-    aliens.append(new_alien)
-for alien in aliens[0:3]:
-    if alien['color'] == 'green':
-        alien['color'] = 'yellow'
-        alien['speed'] = 'medium'
-        alien['points'] = 10
-# Вывод первых 5 пришельцев:
-for alien in aliens[0:5]:
-    print(alien)
-    print("...")
+bio_zakaz = {
+    "name": "Zakaz", 
+    "familia": "67",
+    "city": "Helsink",
+    "age": 17
+}
+
+bio_parya = {
+    "name": "Yarik", 
+    "familia": "godota",
+    "city": "Minsk",
+    "age": 18    
+}
+
+bio_maga = {
+    "name": "Maga", 
+    "familia": "Shelbi",
+    "city": "Astana",
+    "age": 16
+}
+
+people = [bio_maga, bio_zakaz, bio_parya]
+
+for a in people:
+    print(a)
