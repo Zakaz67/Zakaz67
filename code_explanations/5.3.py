@@ -1,8 +1,9 @@
-age = 12
-if age < 4:
-    price = 0
-elif age < 18:
-    price = 5
-else:
-    price = 10 
-print(f"ваш билет будет стоить {price} баксов")
+alien_color = "green"
+
+if alien_color == "green":
+    point = 5 
+    print(f"вы получили {point}")
+
+if alien_color == "yellow":
+    point = 10 
+    print(f"вы получили {point}")

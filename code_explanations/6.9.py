@@ -4,5 +4,7 @@ favorite_places = {
     "aque": "oil center",
 }
 for place, name in favorite_places.items():
-    print(f"\nлюбимая место {name}:")
-    print(f"{place}")
+    print(f"\nлюбимая место {place}:")
+    print(f"{name}")
+
+#немного попутал с ключом и значение но чет лень менять полх
