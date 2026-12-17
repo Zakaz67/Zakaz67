@@ -1,4 +1,4 @@
-def greet_user():
-    """Выводит простое приветствие."""
-    print("Hello!")
-greet_user()
+def display_message(info):
+    "этот функция показывает что ты сегодня проходил"
+    print(f"ты сегодня проходил {info}")
+display_message("функцию")
