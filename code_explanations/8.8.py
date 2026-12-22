@@ -14,5 +14,5 @@ while True:
     d = input("напиши q чтоб выйти" + "\nего музон : ")
     if d == "q":
         break
-a = make_album(k, d)
-print(a)
+    a = make_album(k, d)
+    print(a)
